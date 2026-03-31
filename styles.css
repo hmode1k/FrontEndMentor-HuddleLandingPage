@@ -24,7 +24,8 @@ body {
     height: 100vh;
     background-color: var(--purple-700);
     background-image: url(./images/bg-desktop.svg);
-    background-size: contain;
+    background-size: cover;
+    background-position: top right;
     background-repeat: no-repeat;
     position: relative;
     overflow: hidden;
@@ -50,7 +51,7 @@ main {
 .main {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    align-items: start;
+    align-items: center;
     justify-content: center;
     padding: 1rem;
 
@@ -108,8 +109,8 @@ main button:hover {
 
 .socials-section {
     position: absolute;
-    top: 85%;
-    right: 5%;
+    bottom: 2rem;
+    right: 3rem;
 }
 
 .socials {
@@ -145,4 +146,39 @@ footer {
 .socials button:hover {
     border: 1px solid var(--magenta-400);
     color: var(--magenta-400);
+}
+
+
+@media (max-width: 768px) {
+
+    body {
+        background-image: url(./images/bg-mobile.svg);
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: top left;
+    }
+
+
+    .main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+
+        section {
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+    }
+
+    .socials-section {
+        bottom: 3rem;
+        right: 50%;
+        transform: translateX(50%);
+    }
+
+
 }
